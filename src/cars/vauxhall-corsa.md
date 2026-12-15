@@ -1,6 +1,6 @@
 ---
-title: Vauxhall Corsa
-slug: Vauxhall Corsa
+title: Vauxhall Corsa 1.4
+slug: Vauxhall Corsa 1.4
 year: 2017
 weekly_price: 99
 deposit: 499
